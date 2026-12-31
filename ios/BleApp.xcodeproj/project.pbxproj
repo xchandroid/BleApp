@@ -1,0 +1,698 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1024D068FB5AA21E37954820 /* FrameProtocol.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 8496DF1F4D1B80B6300D7626 /* FrameProtocol.swift */;
+		};
+		1D10B790B2D30E0860004AC2 /* AdvertiseCodec.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 5ED86F94599305CFB6DA1633 /* AdvertiseCodec.swift */;
+		};
+		22FC0D4118F2A6AA2F0C766E /* BleUiState.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = CDC39381768781F026426C07 /* BleUiState.swift */;
+		};
+		25479D8EDEFF22861E64C329 /* HelloCodec.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 71F99D2A0DE63EBA0C305316 /* HelloCodec.swift */;
+		};
+		4549BBB90C4BE95B83A92455 /* LocalStore.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = C39B08146AB9B4134A7CBB47 /* LocalStore.swift */;
+		};
+		6B10542AAC1C9B0B635A57EA /* ProfileEditView.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 384DF12E8863BCA8E762BC9E /* ProfileEditView.swift */;
+		};
+		6B3984CA512637CDF2891104 /* ChatView.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 9D22450B8E9C8BC331CEE05A /* ChatView.swift */;
+		};
+		7C0E2B1817C3938229E729FB /* DiscoveryView.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = A46C0983FD85F395DB952324 /* DiscoveryView.swift */;
+		};
+		87F82EE82BA552CB33E7D1E2 /* RootView.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 2DE3A919767155BE02BA1904 /* RootView.swift */;
+		};
+		8A96AAB321CFD7BD47FA8FBE /* FrameProtocolTests.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = CCE86B26D79FB5BB7091F17E /* FrameProtocolTests.swift */;
+		};
+		9D58C0619FEE723206B36489 /* BleConstants.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = DF6C212CB8AC318C5E2B41F3 /* BleConstants.swift */;
+		};
+		A69CBABEFCECABF99C1FB382 /* AppModel.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = E81835C4603011EEE4E04465 /* AppModel.swift */;
+		};
+		B9CB306C4E2C3290FE6CB30E /* AdvertiseCodecTests.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 40922B75CFBC6C51421FEF4C /* AdvertiseCodecTests.swift */;
+		};
+		C35D4E03016A36AC06C8C80B /* CryptoTests.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 5DBC70101F4C2B651DF37650 /* CryptoTests.swift */;
+		};
+		D46A29304C9D529F769B67CC /* ShortCodes.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = FB8FA2B963F8B048ADA8AF5F /* ShortCodes.swift */;
+		};
+		DF8CA8C115E80336E488045A /* BleAppApp.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 8F80295BF36A29C898C1AE1D /* BleAppApp.swift */;
+		};
+		E31CF52E6E2BE0F400669A9D /* Crypto.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 5B6846E6710368E677AA1322 /* Crypto.swift */;
+		};
+		E34AB1E05CE7F3C7312BD52B /* Models.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 4881B14842F37BE9CE4F8B27 /* Models.swift */;
+		};
+		F09E927A25F7627C9A665B74 /* Theme.swift in Sources */ = {
+			isa = PBXBuildFile;
+			fileRef = 2B68F0A010ABBE042A37326D /* Theme.swift */;
+		};
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		193D0A8035DE97CF1A3652FD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 310FAAB3861D3DFE7F3AF72B;
+			remoteInfo = BleApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0338EF62F60849AF4B7BD21C /* BleApp.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = BleApp.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		09CD3F2209CC8C21ED824393 /* BleAppTests.xctest */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = BleAppTests.xctest;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		2B68F0A010ABBE042A37326D /* Theme.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Theme.swift;
+			sourceTree = "<group>";
+		};
+		2DE3A919767155BE02BA1904 /* RootView.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = RootView.swift;
+			sourceTree = "<group>";
+		};
+		384DF12E8863BCA8E762BC9E /* ProfileEditView.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ProfileEditView.swift;
+			sourceTree = "<group>";
+		};
+		40922B75CFBC6C51421FEF4C /* AdvertiseCodecTests.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AdvertiseCodecTests.swift;
+			sourceTree = "<group>";
+		};
+		4881B14842F37BE9CE4F8B27 /* Models.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Models.swift;
+			sourceTree = "<group>";
+		};
+		5B6846E6710368E677AA1322 /* Crypto.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Crypto.swift;
+			sourceTree = "<group>";
+		};
+		5DBC70101F4C2B651DF37650 /* CryptoTests.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = CryptoTests.swift;
+			sourceTree = "<group>";
+		};
+		5ED86F94599305CFB6DA1633 /* AdvertiseCodec.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AdvertiseCodec.swift;
+			sourceTree = "<group>";
+		};
+		71F99D2A0DE63EBA0C305316 /* HelloCodec.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = HelloCodec.swift;
+			sourceTree = "<group>";
+		};
+		8496DF1F4D1B80B6300D7626 /* FrameProtocol.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = FrameProtocol.swift;
+			sourceTree = "<group>";
+		};
+		8CF17639FD5C102A95EB2219 /* Info.plist */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = Info.plist;
+			sourceTree = "<group>";
+		};
+		8F80295BF36A29C898C1AE1D /* BleAppApp.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = BleAppApp.swift;
+			sourceTree = "<group>";
+		};
+		9D22450B8E9C8BC331CEE05A /* ChatView.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ChatView.swift;
+			sourceTree = "<group>";
+		};
+		A46C0983FD85F395DB952324 /* DiscoveryView.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = DiscoveryView.swift;
+			sourceTree = "<group>";
+		};
+		C39B08146AB9B4134A7CBB47 /* LocalStore.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = LocalStore.swift;
+			sourceTree = "<group>";
+		};
+		CCE86B26D79FB5BB7091F17E /* FrameProtocolTests.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = FrameProtocolTests.swift;
+			sourceTree = "<group>";
+		};
+		CDC39381768781F026426C07 /* BleUiState.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = BleUiState.swift;
+			sourceTree = "<group>";
+		};
+		DF6C212CB8AC318C5E2B41F3 /* BleConstants.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = BleConstants.swift;
+			sourceTree = "<group>";
+		};
+		E81835C4603011EEE4E04465 /* AppModel.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = AppModel.swift;
+			sourceTree = "<group>";
+		};
+		FB8FA2B963F8B048ADA8AF5F /* ShortCodes.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = ShortCodes.swift;
+			sourceTree = "<group>";
+		};
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6EFAB1ECC0D092E20FE51FCD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		35F1006C97E0D485FB4F1132 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		518DA81DB9B99529C0C0AEBE /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				004683F7F30E68E851CB4537,
+				91B045B258CBCD41A63C0DD6,
+				2F3A6B1E78F896718625FF06,
+			);
+			sourceTree = "<group>";
+		};
+		2F3A6B1E78F896718625FF06 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0338EF62F60849AF4B7BD21C,
+				09CD3F2209CC8C21ED824393,
+			);
+			sourceTree = "<group>";
+		};
+		004683F7F30E68E851CB4537 /* BleApp */ = {
+			isa = PBXGroup;
+			children = (
+				82B62820183520E6B8D214DD,
+				07001DD74B92BDDDEB719309,
+				06894CCB4A2A791C5451C188,
+				8CF17639FD5C102A95EB2219,
+			);
+			path = BleApp;
+			sourceTree = "<group>";
+		};
+		82B62820183520E6B8D214DD /* BleApp/App */ = {
+			isa = PBXGroup;
+			children = (
+				8F80295BF36A29C898C1AE1D,
+				E81835C4603011EEE4E04465,
+				2DE3A919767155BE02BA1904,
+				2B68F0A010ABBE042A37326D,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		07001DD74B92BDDDEB719309 /* BleApp/Core */ = {
+			isa = PBXGroup;
+			children = (
+				B52649612E9175010D2EB517,
+				2860206B1AC060775DC2EA44,
+				21C5BEBD5B0CD8ABB95BC678,
+				94CDA73DAF61B1F995E999F5,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		B52649612E9175010D2EB517 /* BleApp/Core/Model */ = {
+			isa = PBXGroup;
+			children = (
+				4881B14842F37BE9CE4F8B27,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		2860206B1AC060775DC2EA44 /* BleApp/Core/Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				FB8FA2B963F8B048ADA8AF5F,
+				5ED86F94599305CFB6DA1633,
+				8496DF1F4D1B80B6300D7626,
+				5B6846E6710368E677AA1322,
+				71F99D2A0DE63EBA0C305316,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		21C5BEBD5B0CD8ABB95BC678 /* BleApp/Core/Data */ = {
+			isa = PBXGroup;
+			children = (
+				C39B08146AB9B4134A7CBB47,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		94CDA73DAF61B1F995E999F5 /* BleApp/Core/BLE */ = {
+			isa = PBXGroup;
+			children = (
+				DF6C212CB8AC318C5E2B41F3,
+				CDC39381768781F026426C07,
+			);
+			path = BLE;
+			sourceTree = "<group>";
+		};
+		06894CCB4A2A791C5451C188 /* BleApp/Features */ = {
+			isa = PBXGroup;
+			children = (
+				543CE9AB75BC1BD08338BDBE,
+				01612AE57E9822C1D382A91F,
+				A3805926FB99D0148E2DA00A,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		543CE9AB75BC1BD08338BDBE /* BleApp/Features/Discovery */ = {
+			isa = PBXGroup;
+			children = (
+				A46C0983FD85F395DB952324,
+			);
+			path = Discovery;
+			sourceTree = "<group>";
+		};
+		01612AE57E9822C1D382A91F /* BleApp/Features/Profile */ = {
+			isa = PBXGroup;
+			children = (
+				384DF12E8863BCA8E762BC9E,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		A3805926FB99D0148E2DA00A /* BleApp/Features/Chat */ = {
+			isa = PBXGroup;
+			children = (
+				9D22450B8E9C8BC331CEE05A,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		91B045B258CBCD41A63C0DD6 /* BleAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				40922B75CFBC6C51421FEF4C,
+				CCE86B26D79FB5BB7091F17E,
+				5DBC70101F4C2B651DF37650,
+			);
+			path = BleAppTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		310FAAB3861D3DFE7F3AF72B /* BleApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5505F9AF814A7F0992DE2402 /* Build configuration list for PBXNativeTarget "BleApp" */;
+			buildPhases = (
+				4821909E9BF9E73E471FEA84 /* Sources */,
+				6EFAB1ECC0D092E20FE51FCD /* Frameworks */,
+				F667297ED3AB90EAC07798D4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BleApp;
+			productName = BleApp;
+			productReference = 0338EF62F60849AF4B7BD21C /* BleApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		227167A8F770B3DFE461EBAD /* BleAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9B28569972ABC6047BF58B22 /* Build configuration list for PBXNativeTarget "BleAppTests" */;
+			buildPhases = (
+				D3B6D4B6799995BE6A7BCB75 /* Sources */,
+				35F1006C97E0D485FB4F1132 /* Frameworks */,
+				6D500EBBE8103AB1D9AC843C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5A0AB56B64A077C4F9DAD608 /* PBXTargetDependency */,
+			);
+			name = BleAppTests;
+			productName = BleAppTests;
+			productReference = 09CD3F2209CC8C21ED824393 /* BleAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					310FAAB3861D3DFE7F3AF72B = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					227167A8F770B3DFE461EBAD = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 310FAAB3861D3DFE7F3AF72B;
+					};
+				};
+			};
+			buildConfigurationList = 7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "BleApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 518DA81DB9B99529C0C0AEBE;
+			productRefGroup = 2F3A6B1E78F896718625FF06 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				310FAAB3861D3DFE7F3AF72B /* BleApp */,
+				227167A8F770B3DFE461EBAD /* BleAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F667297ED3AB90EAC07798D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D500EBBE8103AB1D9AC843C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4821909E9BF9E73E471FEA84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF8CA8C115E80336E488045A /* BleAppApp.swift in Sources */,
+				A69CBABEFCECABF99C1FB382 /* AppModel.swift in Sources */,
+				87F82EE82BA552CB33E7D1E2 /* RootView.swift in Sources */,
+				F09E927A25F7627C9A665B74 /* Theme.swift in Sources */,
+				E34AB1E05CE7F3C7312BD52B /* Models.swift in Sources */,
+				D46A29304C9D529F769B67CC /* ShortCodes.swift in Sources */,
+				1D10B790B2D30E0860004AC2 /* AdvertiseCodec.swift in Sources */,
+				1024D068FB5AA21E37954820 /* FrameProtocol.swift in Sources */,
+				E31CF52E6E2BE0F400669A9D /* Crypto.swift in Sources */,
+				25479D8EDEFF22861E64C329 /* HelloCodec.swift in Sources */,
+				4549BBB90C4BE95B83A92455 /* LocalStore.swift in Sources */,
+				9D58C0619FEE723206B36489 /* BleConstants.swift in Sources */,
+				22FC0D4118F2A6AA2F0C766E /* BleUiState.swift in Sources */,
+				7C0E2B1817C3938229E729FB /* DiscoveryView.swift in Sources */,
+				6B10542AAC1C9B0B635A57EA /* ProfileEditView.swift in Sources */,
+				6B3984CA512637CDF2891104 /* ChatView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D3B6D4B6799995BE6A7BCB75 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B9CB306C4E2C3290FE6CB30E /* AdvertiseCodecTests.swift in Sources */,
+				8A96AAB321CFD7BD47FA8FBE /* FrameProtocolTests.swift in Sources */,
+				C35D4E03016A36AC06C8C80B /* CryptoTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5A0AB56B64A077C4F9DAD608 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 310FAAB3861D3DFE7F3AF72B /* BleApp */;
+			targetProxy = 193D0A8035DE97CF1A3652FD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		58F04E6CEF79D04D48A072E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.bleapp.ios.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BleApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BleApp";
+			};
+			name = Debug;
+		};
+		88A29AB70C762FCDF6D9A1D3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8BEF7D6F48ABC8DA506281C2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.bleapp.ios.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BleApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BleApp";
+			};
+			name = Release;
+		};
+		91B8F6FB95707A0AB87A87F1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BleApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.bleapp.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BB071F776B40F4837F61A6A3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BleApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.bleapp.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C19BB360D63F1BA9F02BAB59 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "BleApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C19BB360D63F1BA9F02BAB59 /* Debug */,
+				88A29AB70C762FCDF6D9A1D3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5505F9AF814A7F0992DE2402 /* Build configuration list for PBXNativeTarget "BleApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91B8F6FB95707A0AB87A87F1 /* Debug */,
+				BB071F776B40F4837F61A6A3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9B28569972ABC6047BF58B22 /* Build configuration list for PBXNativeTarget "BleAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				58F04E6CEF79D04D48A072E5 /* Debug */,
+				8BEF7D6F48ABC8DA506281C2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
