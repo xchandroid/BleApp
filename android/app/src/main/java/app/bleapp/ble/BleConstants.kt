@@ -1,0 +1,50 @@
+package app.bleapp.ble
+
+import java.util.UUID
+
+object BleConstants {
+    val SERVICE_UUID: UUID = UUID.fromString("8E4D0001-6B7A-4C3E-9F2A-1B2C3D4E5F60")
+    val RX_UUID: UUID = UUID.fromString("8E4D0002-6B7A-4C3E-9F2A-1B2C3D4E5F60")
+    val TX_UUID: UUID = UUID.fromString("8E4D0003-6B7A-4C3E-9F2A-1B2C3D4E5F60")
+    val CCCD_UUID: UUID = UUID.fromString("00002902-0000-1000-8000-00805F9B34FB")
+
+    const val CHUNK_SIZE = 20
+    const val DEFAULT_ATT_MTU = 23
+    const val TARGET_MTU = 517
+    const val MAX_CHUNK_SIZE = 494
+    const val MTU_NEGOTIATE_TIMEOUT_MS = 800L
+    const val CONNECT_TIMEOUT_MS = 12000L
+    const val HELLO_TIMEOUT_MS = 8000L
+    const val CONNECT_CONFIRM_TIMEOUT_MS = 30000L
+    const val CONNECT_REJECT_REASON_USER = 1
+    const val CONNECT_REJECT_REASON_TIMEOUT = 2
+    const val ACK_TIMEOUT_MS = 8000L
+    const val ACK_MAX_RETRIES = 2
+    const val NOTIFY_PACE_MS = 12L
+    const val NOTIFY_CALLBACK_MIN_GAP_MS = 6L
+    const val SCAN_PRUNE_MS = 2000L
+    const val PEER_STALE_MS = 15000L
+    const val MAX_TEXT_CHARS = 500
+    const val MAX_HISTORY = 200
+    const val MAX_RECENT_IDS = 512
+    const val BYE_FLUSH_MS = 180L
+    const val AUTO_RECONNECT_RETRY_MS = 1500L
+    const val AUTO_RECONNECT_FAST_DELAY_MS = 250L
+    const val AUTO_RECONNECT_SLOW_DELAY_MS = 2000L
+    const val AUTO_RECONNECT_FRESH_MS = 3000L
+    const val SIGNAL_RSSI_INTERVAL_MS = 4000L
+    const val VOICE_PART_TIMEOUT_MS = 8000L
+    const val IMAGE_PART_TIMEOUT_MS = 8000L
+    const val PART_WINDOW = 4
+    const val VOICE_MAX_DURATION_MS = 60000L
+    const val VOICE_MIN_DURATION_MS = 800L
+    const val CALL_RING_TIMEOUT_MS = 30000L
+    const val CALL_AUDIO_QUEUE_MAX = 12
+    const val CALL_AUDIO_WRITE_TIMEOUT_MS = 150L
+    const val SPEED_TEST_DURATION_MS = 4000L
+    const val SPEED_TEST_QUEUE_CHUNKS_MAX = 16
+    const val SPEED_TEST_NOTIFY_INTERVAL_MS = 10L
+    const val SPEED_TEST_REPORT_TIMEOUT_MS = 10000L
+    const val SPEED_TEST_PING_COUNT = 5
+    const val NICKNAME_MANUFACTURER_ID = 0x424C
+}
